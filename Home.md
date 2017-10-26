@@ -10,8 +10,6 @@ Sample Classifications and regressions:
 `from sklearn.tree import DecisionTreeRegressor`
 `regressor = DecisionTreeRegressor(random_state = 0)`
 
-![alt text](/Users/mithunkhatri/Dev/Projects/ML/photos/DecisionTreeRegressor.png "DecisionTreeRegressor")
-
 # DecisionTreeClassifier
 `from sklearn.tree import DecisionTreeClassifier`
 `classifier = DecisionTreeClassifier(criterion = 'entropy', random_state = 0)`
